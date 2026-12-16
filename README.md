@@ -1,41 +1,42 @@
-# 📊 Data & Visual Lab: Transformamos Datos en Soluciones Visuales que Impactan
+# Data & Visual Lab: Landing Page
 
-Este repositorio contiene la estructura y documentación para el *landing page* de **Data & Visual Lab**, una iniciativa dedicada a empoderar a estudiantes, docentes y emprendedores con análisis de datos, diseño visual y formación práctica. 
-## 🎯 Propuesta de Valor
+**English** · [Español](README.es.md)
 
-Nos enfocamos en resolver los desafíos comunes de la información:
+Static landing page for **Data & Visual Lab**, an initiative that helps students, teachers and entrepreneurs with data analysis, visual design and hands-on training (Power BI, Excel, Canva and Notion).
 
-* **Datos Desordenados:** Organizamos y transformamos la información en *insights* accionables y limpios.
-* **Presentaciones Aburridas:** Diseñamos *dashboards* y presentaciones con impacto visual y estructura narrativa.
-* **Necesidad de Formación:** Ofrecemos talleres prácticos y tutorías personalizadas (*bootcamps* y talleres en Power BI, Excel, Canva y Notion).
+**Live site:** <https://valeriaflorezs.github.io/DataVisualLab/>
 
-## 💻 Servicios y Enfoque
+## What the site covers
 
-Ofrecemos soluciones adaptadas a cada etapa de un proyecto académico o de emprendimiento:
+- **Value proposition:** turn messy data into clear insights, design dashboards and presentations with a narrative, and offer practical workshops and 1:1 tutoring.
+- **Services and starting prices (COP):**
 
-| Servicio Clave | Ideal para | Tarifas (Desde) |
-| :--- | :--- | :--- |
-| **Dashboard Académico** | Tesis e Investigaciones (Diseño de dashboards interactivos profesionales). | $60.000 COP |
-| **Data Fácil** | Análisis y Visualización de datos de Estadísticas/Encuestas. | $60.000 COP |
-| **Visualiza tu Proyecto** | Diseño visual para presentaciones académicas. | $40.000 COP |
-| **Domina la Herramienta** | Tutoría personalizada 1:1 para dominio técnico. | $30.000 COP |
+| Service | Best for | From |
+|---|---|---|
+| Academic Dashboard | Theses and research: interactive dashboards | $60,000 |
+| Easy Data | Analysis and visualization of statistics or survey data | $60,000 |
+| Visualize Your Project | Visual design for academic presentations | $40,000 |
+| Master the Tool | 1:1 tutoring | $30,000 |
 
-## 🛠️ Stack Tecnológico Dominado
+- **Process:** a free 20-minute call, a tailored proposal with time, cost and deliverables, and delivery with training.
+- Portfolio, team and tools sections.
 
-El laboratorio utiliza un conjunto de herramientas profesionales y lenguajes de programación para la gestión, análisis y visualización de datos.
+## Tech stack
 
-* **Business Intelligence (BI):** Power BI, Excel.
-* **Diseño Visual:** Canva, Notion.
-* **Programación:** Python, Java.
+HTML · CSS · JavaScript · GitHub Pages
 
-## 🚀 Cómo Empezar a Trabajar Juntos
+## Getting started
 
-El proceso de consultoría se simplifica en tres pasos claros:
+Open `index.html` in a browser. GitHub Pages serves the site from `docs/`.
 
-1.  **Conversemos:** Consulta gratuita exploratoria de 20 minutos.
-2.  **Propuesta Personalizada:** Plan con tiempos, costos y entregables definidos.
-3.  **Entrega con Impacto:** Proyecto terminado con capacitación para el uso confiado de la solución.
+## Project structure
 
----
+```
+index.html     # landing page
+docs/          # published copy for GitHub Pages
+assets/        # logos, icons, illustrations and portfolio images
+```
 
-**[📍 Ver el sitio web completo para tarifas detalladas y portafolio](https://valeriaflorezs.github.io/DataVisualLab/)**
+## Author
+
+**Valeria Florez Sarmiento** · [GitHub](https://github.com/valeriaflorezs)
